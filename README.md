@@ -16,7 +16,8 @@ funniest message a grandma would send, in an authentic grandma voice.
 118 characters. The joke turns on a long marriage: Grandpa's petty
 sabotage backfires, because Grandma discovers that not hearing him
 lose is better than winning — and she reports it to her grandchild
-with serene, signed-off delight.
+with serene, signed-off delight. The hearing aids, one suspects,
+will stay hidden a little longer than Grandpa planned.
 
 ## Run
 
